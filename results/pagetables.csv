@@ -1,0 +1,7 @@
+workload,pt,bytes,flat_bytes
+mixed,flat,5240,5240
+mixed,twolevel,49200,5240
+interactive,flat,12288,12288
+interactive,twolevel,49200,12288
+sparse,flat,19200000,19200000
+sparse,twolevel,215376,19200000
