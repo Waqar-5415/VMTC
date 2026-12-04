@@ -25,4 +25,4 @@ printf '  %-62s' "unknown option is rejected"
 if "$BIN" --quiet --nonsense >/dev/null 2>&1; then echo FAILED; fail=1; else echo ok; fi
 printf '  %-62s' "unknown policy is rejected"
 if "$BIN" --quiet trace --policy=random >/dev/null 2>&1; then echo FAILED; fail=1; else echo ok; fi
-[ $fail -eq 0 ] && echo "CLI SMOKE TEST PASSED" || { echo "CLI SMOKE TEST FAILED"; exit 1; }
+if [ "$fail" -eq 0 ]; then echo "CLI SMOKE TEST PASSED"; else echo "CLI SMOKE TEST FAILED"; exit 1; fi
